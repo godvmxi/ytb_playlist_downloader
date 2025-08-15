@@ -1,0 +1,11 @@
+{
+    "cache_path": "/tmp/yt-dlp/data",
+    "download_path": "/mnt/unraid/media/Musics/Youtube-music",
+    "name_format": "%(title)s--%(artist)s--%(upload_date)s.%(ext)s",
+    "delay": 5,
+    "monitors":
+    [
+        {"url": "https://music.youtube.com/playlist?list=PLeDoqnJdJIc4d8Ej8pNJz95-Ov0D8Smi5","dir": "nice", "format": "best"},
+        {"url": "https://music.youtube.com/playlist?list=PLeDoqnJdJIc5wkyAxB3NSgqyMkfKaNuWA", "dir": "good_cn", "format": "best"}
+    ]
+}
